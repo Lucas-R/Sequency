@@ -1,0 +1,14 @@
+C:\Projects\Sequency\Sequency\bin\Debug\net8.0\Sequency.exe
+C:\Projects\Sequency\Sequency\bin\Debug\net8.0\Sequency.deps.json
+C:\Projects\Sequency\Sequency\bin\Debug\net8.0\Sequency.runtimeconfig.json
+C:\Projects\Sequency\Sequency\bin\Debug\net8.0\Sequency.dll
+C:\Projects\Sequency\Sequency\bin\Debug\net8.0\Sequency.pdb
+C:\Projects\Sequency\Sequency\obj\Debug\net8.0\Sequency.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Sequency\Sequency\obj\Debug\net8.0\Sequency.AssemblyInfoInputs.cache
+C:\Projects\Sequency\Sequency\obj\Debug\net8.0\Sequency.AssemblyInfo.cs
+C:\Projects\Sequency\Sequency\obj\Debug\net8.0\Sequency.csproj.CoreCompileInputs.cache
+C:\Projects\Sequency\Sequency\obj\Debug\net8.0\Sequency.dll
+C:\Projects\Sequency\Sequency\obj\Debug\net8.0\refint\Sequency.dll
+C:\Projects\Sequency\Sequency\obj\Debug\net8.0\Sequency.pdb
+C:\Projects\Sequency\Sequency\obj\Debug\net8.0\Sequency.genruntimeconfig.cache
+C:\Projects\Sequency\Sequency\obj\Debug\net8.0\ref\Sequency.dll
