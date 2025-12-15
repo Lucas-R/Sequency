@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Sequency")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0ec1397b9f1c256c9b05da7de18b559c26e251c4")]
 [assembly: System.Reflection.AssemblyProductAttribute("Sequency")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Sequency")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

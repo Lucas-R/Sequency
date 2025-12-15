@@ -7,8 +7,12 @@
       "RelativeMoniker": "D:0:0:{F3110DCA-2620-4F86-81AF-7FF6FDB99A42}|Sequency\\Sequency.csproj|solutionrelative:sequency\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3110DCA-2620-4F86-81AF-7FF6FDB99A42}|Sequency\\Sequency.csproj|c:\\projects\\sequency\\sequency\\models\\filesmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3110DCA-2620-4F86-81AF-7FF6FDB99A42}|Sequency\\Sequency.csproj|solutionrelative:sequency\\models\\filesmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F3110DCA-2620-4F86-81AF-7FF6FDB99A42}|Sequency\\Sequency.csproj|c:\\projects\\sequency\\sequency\\utilities\\progress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3110DCA-2620-4F86-81AF-7FF6FDB99A42}|Sequency\\Sequency.csproj|solutionrelative:sequency\\utilities\\progress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3110DCA-2620-4F86-81AF-7FF6FDB99A42}|Sequency\\Sequency.csproj|c:\\projects\\sequency\\sequency\\utilities\\reader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3110DCA-2620-4F86-81AF-7FF6FDB99A42}|Sequency\\Sequency.csproj|solutionrelative:sequency\\utilities\\reader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,28 +34,41 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Progress.cs",
+              "DocumentMoniker": "C:\\Projects\\Sequency\\Sequency\\Utilities\\Progress.cs",
+              "RelativeDocumentMoniker": "Sequency\\Utilities\\Progress.cs",
+              "ToolTip": "C:\\Projects\\Sequency\\Sequency\\Utilities\\Progress.cs",
+              "RelativeToolTip": "Sequency\\Utilities\\Progress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T19:49:03.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Reader.cs",
+              "DocumentMoniker": "C:\\Projects\\Sequency\\Sequency\\Utilities\\Reader.cs",
+              "RelativeDocumentMoniker": "Sequency\\Utilities\\Reader.cs",
+              "ToolTip": "C:\\Projects\\Sequency\\Sequency\\Utilities\\Reader.cs",
+              "RelativeToolTip": "Sequency\\Utilities\\Reader.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAhwBsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T18:22:16.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Projects\\Sequency\\Sequency\\Program.cs",
               "RelativeDocumentMoniker": "Sequency\\Program.cs",
               "ToolTip": "C:\\Projects\\Sequency\\Sequency\\Program.cs",
               "RelativeToolTip": "Sequency\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAgwFMAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T19:56:44.346Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "FilesModel.cs",
-              "DocumentMoniker": "C:\\Projects\\Sequency\\Sequency\\Models\\FilesModel.cs",
-              "RelativeDocumentMoniker": "Sequency\\Models\\FilesModel.cs",
-              "ToolTip": "C:\\Projects\\Sequency\\Sequency\\Models\\FilesModel.cs",
-              "RelativeToolTip": "Sequency\\Models\\FilesModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T20:39:21.87Z",
+              "WhenOpened": "2025-12-15T18:21:03.636Z",
               "EditorCaption": ""
             }
           ]

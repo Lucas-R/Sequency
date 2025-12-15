@@ -12,3 +12,4 @@ C:\Projects\Sequency\Sequency\obj\Debug\net8.0\refint\Sequency.dll
 C:\Projects\Sequency\Sequency\obj\Debug\net8.0\Sequency.pdb
 C:\Projects\Sequency\Sequency\obj\Debug\net8.0\Sequency.genruntimeconfig.cache
 C:\Projects\Sequency\Sequency\obj\Debug\net8.0\ref\Sequency.dll
+C:\Projects\Sequency\Sequency\obj\Debug\net8.0\Sequency.sourcelink.json
